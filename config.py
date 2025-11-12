@@ -1,0 +1,5 @@
+BOT_TOKEN = "8557501362:AAEnM43TY-mINnj8EbmOeyKdJzdOMpRzpC8"
+PAYMENT_PROVIDER_TOKEN = "Пусто"  
+ADMINS = [512105320]  
+DEBUG = True
+DB_PATH = "bot_data.sqlite"
